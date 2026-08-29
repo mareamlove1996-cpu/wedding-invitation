@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دعوة زفاف</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- الباب المتحرك -->
+    <div class="door-container" id="doorContainer">
+        <div class="door left-door" id="leftDoor"></div>
+        <div class="door right-door" id="rightDoor"></div>
+        <div class="door-handle"></div>
+    </div>
+
+    <!-- محتوى الدعوة -->
+    <div class="invitation-content" id="invitationContent" style="display: none;">
+        <!-- طيور متحركة -->
+        <div class="birds-container" id="birdsContainer"></div>
+
+        <!-- العداد الموقت -->
+        <div class="countdown" id="countdown">
+            <div class="countdown-item">
+                <span id="days">0</span>
+                <p>أيام</p>
+            </div>
+            <div class="countdown-item">
+                <span id="hours">0</span>
+                <p>ساعات</p>
+            </div>
+            <div class="countdown-item">
+                <span id="minutes">0</span>
+                <p>دقائق</p>
+            </div>
+            <div class="countdown-item">
+                <span id="seconds">0</span>
+                <p>ثواني</p>
+            </div>
+        </div>
+
+        <!-- بسم الله الرحمن الرحيم -->
+        <p class="basmala">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+
+        <!-- الآية -->
+        <p class="verse">فإذا الليـــــــالي تكرمت بحضوركم<br>تم السـرور وتمت الأفراح<br>بقلوب يملؤها الحب والتقدير</p>
+
+        <!-- دعوة -->
+        <p class="invitation-text">نتشرف بدعوتكم لحضور حفل زفاف</p>
+
+        <!-- أسماء العرسان مع الخاتم -->
+        <div class="couple-names">
+            <h1 class="groom-name">ملاك</h1>
+            <span class="ring-icon">💍</span>
+            <h1 class="bride-name">خالد</h1>
+        </div>
+
+        <!-- التفاصيل -->
+        <div class="details">
+            <p><strong>📅 التاريخ:</strong> الجمعة، 14 سبتمبر 2026</p>
+            <p><strong>⏰ الساعة:</strong> 10:00 - 12:00</p>
+            <p><strong>📍 المكان:</strong> <a href="https://maps.app.goo.gl/GhTDuNPishRgs9uV6?g_st=ac" target="_blank">قاعة ليالي الياسمين - عمّان</a></p>
+        </div>
+    </div>
+
+    <!-- روابط الملفات الخارجية -->
+    <script src="script.js"></script>
+</body>
+</html>
